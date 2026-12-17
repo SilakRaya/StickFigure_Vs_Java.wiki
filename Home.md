@@ -14,7 +14,9 @@
 * SilakRaya has been around since 2020
 
 ## What is the game all about?
-<img width="1280" height="720" alt="HiPaint_1796596507943" src="https://github.com/user-attachments/assets/aeebd7c4-40e4-4666-929f-f8def16b88bc" />
+<div align="center">
+
+<img width="500" height="300" alt="HiPaint_1796596507943" src="https://github.com/user-attachments/assets/aeebd7c4-40e4-4666-929f-f8def16b88bc" />
 
 A story driven educational puzzle game where the Player takes control of a Stick figure trapped inside a mysterious digital world, where the laws of reality are controlled by Java programming. With the guidance of a mysterious Narrator, the player must learn Java Fundamentals and use programming logic to solve puzzles, overcome obstacles, and confront the mysterious Stick figure Java.
 
