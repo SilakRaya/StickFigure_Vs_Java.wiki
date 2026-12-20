@@ -22,5 +22,8 @@ A story driven educational puzzle game where the Player takes control of a Stick
 
 ### - Learn more on the other page for more detail!
 
+## You can check out this documentation this is where i mostly do my work first to stay updated:
+[Game Design](https://docs.google.com/document/d/e/2PACX-1vTi0a-w8_lFJEtadGQ5NQEfYL093q12AmCQg6wPATUvWL8ggjKsb5llqePXcjoDclcO5mQirEYpEsmi/pub)
+
 ## I also do livestream working on this project
 [SilakRaya Youtube Channel](https://www.youtube.com/@SilakRayaPH)
